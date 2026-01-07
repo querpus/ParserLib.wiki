@@ -74,12 +74,19 @@ It will simply fail the match entirely, like an atomic group.
 Must have only one of these:
 
     x - Ignore Token
+        This token is only used as a marker to assemble a structure and holds no real significance, like a comma.
     n - Token is 'Name' in object, property, or label
+        This token must be a Token\<T\>.
     y - Token is 'Type' in object or typedvalue
+        This token must be a Token\<T\>.
     v - Token is 'Value' in array, property, or typedvalue
+        This token may be anything, including null, also may be absent.
     p - Token is 'Property' in object
+        This token must be a TokenProperty\<T\>.
     f - Token is 'Name' in flag and AddFlag is true.
+        This token must be a Token\<T\>, and you cannot have an 'f' and an 'r' token, they are mutually exclusive.
     r - Token is 'Name' in flag and AddFlag is false.
+        This token must be a Token\<T\>, and you cannot have an 'f' and an 'r' token, they are mutually exclusive.
 
 ### Example
 
