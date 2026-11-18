@@ -1,4 +1,4 @@
-# Token Rules Guide
+# Token Rules Guide (Outdated)
 
   This is a guide to explain the new token system, and the rule syntax.
 
@@ -66,6 +66,7 @@ Your prefix can have one of each of these:
     i - Ignore Case (String Literal Only)
     m - One or many, this token will repeat as long as it can, Possessive, Greedy.
     o - Optional, this token does not trigger a fail if it does not match. Greedy.
+    a - Zero or many, combines o and m. Regex '*' equalivent. Greedy.
 
 If 'm' and 'o' are both specified, it acts as the '*' operator, meaning zero or many, but it stays Greedy.
 Defining 'm' alone or 'im' makes it Possessive, meaning it will not give any matches back, to attempt to find a more suitable match.
